@@ -4,10 +4,12 @@ Agent skill that writes and refines **Midjourney** prompts using practices summa
 
 > **Not affiliated with Midjourney, Inc.** “Midjourney” is a trademark of its respective owner. This skill is a community helper for prompt structure and parameters.
 
+Repository: https://github.com/HaaaappyDay/midjourney-prompt-engineering
+
 ## Install
 
 ```bash
-npx skills add <your-github-user>/midjourney-prompt-engineering
+npx skills add HaaaappyDay/midjourney-prompt-engineering
 ```
 
 Or copy the `midjourney-prompt-engineering/` folder into your agent’s skills directory.
