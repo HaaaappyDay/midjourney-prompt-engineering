@@ -1,0 +1,37 @@
+# midjourney-prompt-engineering
+
+Agent skill that writes and refines **Midjourney** prompts using practices summarized from [official Midjourney docs](https://docs.midjourney.com/hc/en-us/categories/32013335627533-Documentation).
+
+> **Not affiliated with Midjourney, Inc.** “Midjourney” is a trademark of its respective owner. This skill is a community helper for prompt structure and parameters.
+
+## Install
+
+```bash
+npx skills add <your-github-user>/midjourney-prompt-engineering
+```
+
+Or copy the `midjourney-prompt-engineering/` folder into your agent’s skills directory.
+
+## What’s inside
+
+| Path | Purpose |
+|------|---------|
+| `SKILL.md` | Agent instructions (when to use, workflow, output rules) |
+| `references/` | Parameters, image/sref, lexicons, revision playbook, sources, maintenance |
+| `examples/` | Input → output samples |
+| `LICENSE` | MIT |
+
+## Design choices
+
+- **Short prompts** over long instruction lists (official guidance).
+- **8-dimension checklist** for gathering intent—not a mandate to fill every slot.
+- **References on demand** so the main skill stays small in context.
+- **Revision playbook** for common user feedback (scale, cameras in frame, aesthetic vs raw, Chinese classical, etc.).
+
+## Calibrated against
+
+See `metadata` in `SKILL.md` and [references/sources.md](references/sources.md). Re-check Midjourney’s Version and Parameter pages after major releases.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
