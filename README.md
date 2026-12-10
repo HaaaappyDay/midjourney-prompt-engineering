@@ -25,8 +25,7 @@ Or copy the `midjourney-prompt-engineering/` folder into your agent’s skills d
 
 ## Design choices
 
-- **Short prompts** over long instruction lists (official guidance).
-- **8-dimension checklist** for gathering intent—not a mandate to fill every slot.
+- **Optional detail** after the first prompt. When the user wants to explore further, the skill offers scene-specific choices such as viewpoint, lighting, or composition.
 - **References on demand** so the main skill stays small in context.
 - **Revision playbook** for common user feedback (scale, cameras in frame, aesthetic vs raw, Chinese classical, etc.).
 

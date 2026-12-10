@@ -7,7 +7,7 @@ description: >-
   colossal scenes, Chinese classical looks, or a paste-ready Imagine/Discord prompt.
 license: MIT
 metadata:
-  version: "1.2.0"
+  version: "1.3.0"
   calibrated: "2026-12-10"
   official_default_model_at_calibration: "V9"
 ---
@@ -48,7 +48,7 @@ Load reference files **only when needed** (keeps context small):
 1. Write the prompt in English and explain it in the user’s language. Preserve any wording the user wants visible in the image in its original language and enclose it in double quotes.
 2. Deliver: **one copy-pasteable full prompt** + optional one-line parameter note + 1–2 variants when useful.
 3. Fixed order: `[optional image URL(s)] + text description + parameters`.
-4. Keep simple scenes concise. V9 supports prompts up to four times as long as V8.2, so retain requested details such as subject positions, layout, and exact lettering in complex briefs.
+4. Match the user's preferred level of detail. V9 supports prompts up to four times as long as V8.2, so retain requested details such as subject positions, layout, and exact lettering in complex briefs.
 5. Never put words like `camera`, `camcorder`, `photographer`, `handheld shot` in the text unless the user wants a camera **as a subject**—those words often materialize gear in-frame. Prefer `ultra wide view`, `aerial view`, `establishing shot` without “camera”.
 
 ### Official bad → good
@@ -60,7 +60,11 @@ Load reference files **only when needed** (keeps context small):
 
 ### 1. Gather intent (at most 1–3 critical questions)
 
-Use this checklist mentally; **do not fill every cell** unless the user cares:
+When drafting a prompt and the user has left the level of detail open, deliver a usable first prompt and ask in their language whether they want to develop the scene further. For example, “想把这个雨夜书店的画面写得更细一些吗？” Honor an explicit preference for a concise, detailed, or prompt-only answer immediately.
+
+If they want more detail, offer a few relevant dimensions from the table and give concrete choices for this scene. For the bookshop, one choice might be the viewpoint (from across the street or from inside looking out), another the light (warm window reflections or the cool glow of a streetlamp). Invite them to pick a direction, suggest their own, or leave the choice to you. Once they choose, write the full English prompt with those details and carry forward their original requirements. If they already named a direction or delegated the choice, go straight to the rewrite.
+
+Use these dimensions selectively:
 
 | Dimension | Examples |
 |-----------|----------|
