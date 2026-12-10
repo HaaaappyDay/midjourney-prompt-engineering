@@ -7,9 +7,9 @@ description: >-
   colossal scenes, Chinese classical looks, or a paste-ready Imagine/Discord prompt.
 license: MIT
 metadata:
-  version: "1.1.0"
-  calibrated: "2026-10-27"
-  official_default_model_at_calibration: "V8.2"
+  version: "1.2.0"
+  calibrated: "2026-12-10"
+  official_default_model_at_calibration: "V9"
 ---
 
 # Midjourney Prompt Engineering
@@ -20,14 +20,14 @@ Executable recipe grounded in [Midjourney official documentation](https://docs.m
 
 - Prefer live official docs over this skill when they disagree.
 - Do not treat community rumors, outdated “always `--v 5/6`”, or long instructional prose as norms.
-- Model default at last calibration: see frontmatter `metadata` (was V8.2). Before locking `--v`, skim [Version](https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version) if the task is version-sensitive.
+- Omit `--v` in general prompts so the user’s model setting applies. Keep an explicitly requested version. When a feature requires a particular model, check the [official compatibility chart](https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version) and specify the version in the prompt.
 
 Load reference files **only when needed** (keeps context small):
 
 | Need | Read |
 |------|------|
 | Parameter ranges / formatting edge cases | [references/parameters.md](references/parameters.md) |
-| Image Prompt / `--sref` | [references/image-and-style.md](references/image-and-style.md) |
+| Image Prompts, Style References, or editing an existing image | [references/image-and-style.md](references/image-and-style.md) |
 | Aspect presets | [references/aspect-and-presets.md](references/aspect-and-presets.md) |
 | Lexicons (colossal / Chinese classical / aesthetic) | [references/lexicons.md](references/lexicons.md) |
 | User feedback → rewrite moves | [references/revision-playbook.md](references/revision-playbook.md) |
@@ -45,10 +45,10 @@ Load reference files **only when needed** (keeps context small):
 
 ## Output rules
 
-1. **Prompt body in English.** Explanations to the user in their language.
+1. Write the prompt in English and explain it in the user’s language. Preserve any wording the user wants visible in the image in its original language and enclose it in double quotes.
 2. Deliver: **one copy-pasteable full prompt** + optional one-line parameter note + 1–2 variants when useful.
 3. Fixed order: `[optional image URL(s)] + text description + parameters`.
-4. **Short and precise.** Official guidance favors short phrases over long instruction lists.
+4. Keep simple scenes concise. V9 supports prompts up to four times as long as V8.2, so retain requested details such as subject positions, layout, and exact lettering in complex briefs.
 5. Never put words like `camera`, `camcorder`, `photographer`, `handheld shot` in the text unless the user wants a camera **as a subject**—those words often materialize gear in-frame. Prefer `ultra wide view`, `aerial view`, `establishing shot` without “camera”.
 
 ### Official bad → good
@@ -78,7 +78,7 @@ Defaults when unspecified: leave Midjourney’s style room (fewer details → mo
 ### 2. Build the text
 
 - Specific synonyms (`enormous`, not just `big`); specific counts (`three cats`).
-- Describe what you want in the body; exclusions go in `--no`.
+- For a new image, describe the scene and put explicit exclusions in `--no`. For an edit to an existing image, write the change as a direct instruction. See [image editing](references/image-and-style.md#editing-an-existing-image).
 - With Style Reference: describe content; never “copy this style.”
 - For scale, add **anchors** (tiny people, ships, jets, skyscrapers)—see lexicons.
 - For Chinese classical vs Japanese looks, use the Chinese lexicon and `--no kimono, torii` when needed.
@@ -92,22 +92,22 @@ Defaults when unspecified: leave Midjourney’s style room (fewer details → mo
 
 Correct: `vibrant California poppies --ar 2:3`
 
-Common starters: `--ar` + optional `--v` (current official) + `--raw`/`--s` as needed + `--no camera, camcorder, photographer, text, watermark` when photoreal scenes keep growing gear/UI.
+Common starters: `--ar` + `--raw`/`--s` as needed + `--no camera, camcorder, photographer, text, watermark` when photoreal scenes keep growing gear/UI.
 
 Full table → [references/parameters.md](references/parameters.md).
 
 ### 4. Deliver
 
 ```text
-colored pencil illustration of three bright orange California poppies, soft daylight --ar 2:3 --v 8.2
+colored pencil illustration of three bright orange California poppies, soft daylight --ar 2:3
 ```
 
 If the user iterates, apply [references/revision-playbook.md](references/revision-playbook.md) instead of restarting from scratch.
 
 ## Quick refine checklist
 
-1. Strip imperatives into noun-phrase scene description.  
-2. Move “without / no / don’t” into `--no`.  
+1. For a new image, describe the intended result. For an existing image, preserve the requested change.
+2. Check exclusions against required subjects and visible text.
 3. Check parameter placement and spacing.  
 4. More literal → lower `--s` or `--raw`; more adventurous → higher `--s` or light `--c`.  
 5. Locked A/B → same `--seed`.

@@ -9,6 +9,10 @@
 - Crop the reference close to the target `--ar` when possible.
 - Weight with `--iw` (see parameters table).
 
+## Editing an existing image
+
+For a targeted edit, attach the source image and describe the change directly, for example `Change the red umbrella to blue`. On Discord, put up to four source URLs after `--edit`, as in `Change the red umbrella to blue --edit IMAGE_URL`. Replace the placeholder with the source URL. V9 images are edited by the V8.2 Edit Model and the edited images are V8.2. [Edit Model](https://docs.midjourney.com/hc/en-us/articles/48495453462797-Edit-Model) · [Version](https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version)
+
 ## Style Reference `--sref`
 
 - Borrows colors, medium, texture, lighting—not the subject.

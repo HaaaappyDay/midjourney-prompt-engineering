@@ -12,4 +12,4 @@
 | Want people in frame | Name role + clothing + action/placement (`standing in…`, `walking along…`); avoid face-likeness guarantees |
 | Still small / weak subject | Foreground the subject earlier; reduce competing props; one clear action verb phrase |
 
-After each rewrite: keep prompts short; change the **minimum** words that address the complaint; offer at most 2–3 variants unless they ask for more.
+When revising prompt text, change only what addresses the feedback and preserve required details. For changes to a generated image, follow the [Edit Model workflow](image-and-style.md#editing-an-existing-image). Offer at most 2–3 variants unless the user asks for more.

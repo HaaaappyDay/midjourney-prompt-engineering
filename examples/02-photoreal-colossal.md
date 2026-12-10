@@ -5,5 +5,5 @@
 **Output:**
 
 ```text
-photorealistic enormous rusted mechanical deity rising from open ocean, head above storm clouds, tiny freighter ships near its ankles, gray sea spray, ultra wide view --ar 21:9 --v 8.2 --raw --s 45 --no camera, camcorder, photographer, text, watermark
+photorealistic enormous rusted mechanical deity rising from open ocean, head above storm clouds, tiny freighter ships near its ankles, gray sea spray, ultra wide view --ar 21:9 --raw --s 45 --no camera, camcorder, photographer, text, watermark
 ```

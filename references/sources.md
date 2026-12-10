@@ -8,6 +8,7 @@ Skill calibrated against these pages (re-check when Midjourney ships major versi
 - [Stylize](https://docs.midjourney.com/hc/en-us/articles/32196176868109-Stylize)
 - [Chaos / Variety](https://docs.midjourney.com/hc/en-us/articles/32099348346765-Chaos-Variety)
 - [Version](https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version)
+- [Edit Model](https://docs.midjourney.com/hc/en-us/articles/48495453462797-Edit-Model)
 - [Image Prompts](https://docs.midjourney.com/hc/en-us/articles/32040250122381-Image-Prompts)
 - [Style Reference](https://docs.midjourney.com/hc/en-us/articles/32180011136653-Style-Reference)
 - [No](https://docs.midjourney.com/hc/en-us/articles/32173351982093-No)

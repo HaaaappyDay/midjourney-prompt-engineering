@@ -7,5 +7,5 @@
 **Output:**
 
 ```text
-photorealistic vast coastal cliff war scene, dense ranks of ancient cavalry filling the ridge, lead rider with raised whip, enormous war banners, rough gray ocean, ultra wide establishing shot --ar 21:9 --v 8.2 --raw --s 50 --no camera, camcorder, photographer, tripod, text, watermark
+photorealistic vast coastal cliff war scene, dense ranks of ancient cavalry filling the ridge, lead rider with raised whip, enormous war banners, rough gray ocean, ultra wide establishing shot --ar 21:9 --raw --s 50 --no camera, camcorder, photographer, tripod, text, watermark
 ```
